@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Daftar</name>
+   <tag></tag>
+   <elementGuidId>f37eadb9-ae8b-4fb4-9fc0-5e7a0c21cd0c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' desktop-only ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-signUP ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.desktop-only .btn-signUP</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Daftar&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>08f544b4-0b90-4e4a-a458-58521a882a3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn-signUP</value>
+      <webElementGuid>f8c561b3-8c8e-4a28-a0b0-bd34809f0a3e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Daftar</value>
+      <webElementGuid>5f5b53f2-13f0-49a4-92f1-12f411a22f62</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4e2b34ed784950d4208fe5d05ba6b1ff</value>
+      <webElementGuid>121d1eab-5e22-42e4-a178-aaea5d74aec8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' desktop-only ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-signUP ')]</value>
+      <webElementGuid>608480ff-6992-4b40-8f46-34f5a2d38934</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' desktop-only ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' btn-signUP ')]</value>
+      <webElementGuid>d74206eb-1ac1-4bb0-9481-cbefbe04d89d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[(text() = 'Daftar' or . = 'Daftar')]</value>
+      <webElementGuid>1390bcfd-75c4-46c5-9198-437ba00ba9f7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_TENTANG</name>
+   <tag></tag>
+   <elementGuidId>6aaacb9e-b00f-4be2-807b-274e7e6b05ce</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[(@href = '/tentang') and (@data-v-4d808a77 = '')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a[href=&quot;\/tentang&quot;][data-v-4d808a77=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;TENTANG&quot;s]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>9949047e-1a0f-47b7-85b9-53424f5e2864</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/tentang</value>
+      <webElementGuid>b1d8c4b2-ab3c-4c84-a7cd-7319eadde90d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>TENTANG</value>
+      <webElementGuid>743b5fc6-3501-4d40-bcc6-506f8618cd3a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-26544ca76a50c268eaa92a8aefe770e4</value>
+      <webElementGuid>931b7e64-f68c-43ad-bdb2-b21fd427040c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//a[(@href = '/tentang') and (@data-v-4d808a77 = '')]</value>
+      <webElementGuid>5cab2441-f06b-4645-bec6-b454059fbf95</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//a[(@href = '/tentang') and (@data-v-4d808a77 = '')]</value>
+      <webElementGuid>c6ebc5f4-78d9-4c04-9d30-b927ad759d93</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/tentang' and (text() = 'TENTANG' or . = 'TENTANG')]</value>
+      <webElementGuid>a2d321f8-46a4-40fc-8d3f-5b3e9f14238b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

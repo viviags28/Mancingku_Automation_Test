@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h2_Mancingku</name>
+   <tag></tag>
+   <elementGuidId>421e6894-5c5f-4588-b639-a943a75dea74</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h2[@data-v-4d808a77 = '']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>h2[data-v-4d808a77=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Mancingku&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h2</value>
+      <webElementGuid>79c55142-b631-4f5c-bfdc-cfc3d671cd05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Mancingku</value>
+      <webElementGuid>c4f2e385-0dd1-42e2-904a-12ae9e74289e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-13a76e75b4c4bd5836cb47d5210bd4aa</value>
+      <webElementGuid>de3c9a0a-a937-4ee7-bf34-5d3aa5645feb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h2[@data-v-4d808a77 = '']</value>
+      <webElementGuid>952fa177-c017-4cdd-9ecc-303d03fedcf0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//h2[@data-v-4d808a77 = '']</value>
+      <webElementGuid>d44febfa-289f-4b16-afb4-3d80a548f8a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h2[(text() = 'Mancingku' or . = 'Mancingku')]</value>
+      <webElementGuid>36c38927-9f16-4be4-9873-cf9a7003cbf9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
