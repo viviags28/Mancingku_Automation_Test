@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-014_Melihat_Tiket_Pemesanan</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>22052e27-b48d-447b-8e0f-e7b4b7d66c51</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-001_Registrasi_Pengguna_Baru_Data_Valid</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cacbe560-3281-46a2-b74a-d2d3944fdcd4</testCaseGuid>
+</TestCaseEntity>

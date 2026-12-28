@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-009_Pencarian_Spot_Berdasarkan_Lokasi_Pengguna</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e3a69cc3-33db-4614-b0ac-353225abc5a8</testCaseGuid>
+</TestCaseEntity>

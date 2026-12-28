@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-012_Pemesanan_Tiket_Valid_Dengan_Sewa_Alat</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f5711cd2-7718-4b8b-bc2f-5dcc0667b3ec</testCaseGuid>
+</TestCaseEntity>

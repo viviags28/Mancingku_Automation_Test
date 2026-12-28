@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_053_Booking_Tanpa_Login</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>createdByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>VIVI AGUSTINA SURYANA</value>
+         </entry>
+         <entry>
+            <key>createdByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>7fe09d48-d4d8-4ea3-aa8e-fa709cdf721b</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>600d1a28-6ae0-4be6-a8cb-928bf1c7e23f</testCaseGuid>
+</TestCaseEntity>
