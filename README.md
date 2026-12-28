@@ -21,6 +21,8 @@ Repo ini hanya berisi skrip pengujian, kode aplikasinya tidak disertakan.
 | Katalog, Blog, dan Tentang Kami | TC-023 s.d. TC-024 | 2 | 0 |
 | **Total** | **24** | **23** | **1** |
 
+Catatan: TC-050 sampai TC-053 adalah skrip versi lama sebelum ada perubahan test case, jadi tidak dihitung dalam 24 test case di atas.
+
 ## Temuan
 **TC-015: Tiket belum dibayar tidak muncul di riwayat**
 - **Langkah:** buat booking tanpa membayar, lalu buka daftar tiket di Profile.
